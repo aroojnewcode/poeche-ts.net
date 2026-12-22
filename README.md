@@ -1,4 +1,4 @@
-# poecheats.net — PoE Cheats
+# poeche-ts.net — poecheats.net (PoE Cheats)
 
 Storefront for **Path of Exile** on Windows PC: player ESP, aim settings, utilities, guides, and product availability information.
 
