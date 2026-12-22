@@ -16,7 +16,7 @@ const accessPlan: ProductPlan = {
 
 /**
  * Optional starting USD prices for Product JSON-LD Offers.
- * Set only when the value matches live checkout; leave undefined to skip Offer
+ * Set only when the value maps live checkout; leave undefined to skip Offer
  * (FAQ rich results still apply — invalid priceless Offers do not).
  */
 /** Starting USD from live checkout (verified 2026-11-11). Omit slug when price unknown. */

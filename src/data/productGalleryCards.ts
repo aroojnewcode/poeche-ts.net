@@ -1,4 +1,4 @@
-import { BODYCAM_RAID_IMAGE_URLS } from './bodycamImageUrls';
+import { POE_MAP_IMAGE_URLS } from './poeImageUrls';
 
 export interface ProductGalleryCard {
   id: string;
@@ -9,25 +9,25 @@ export interface ProductGalleryCard {
   points: string[];
 }
 
-/** In-raid gallery cards on the Bodycam products hub. */
+/** In-raid gallery cards on the Path of Exile products hub. */
 export const productGalleryCards: ProductGalleryCard[] = [
   {
-    id: 'bodycam-combat-assist',
+    id: 'PoE-combat-assist',
     title: 'Combat & Aim',
-    image: BODYCAM_RAID_IMAGE_URLS[0],
-    imageAlt: 'Bodycam in-raid gameplay screenshot',
+    image: POE_MAP_IMAGE_URLS[0],
+    imageAlt: 'Path of Exile in-raid gameplay screenshot',
     tag: 'Combat',
     points: [
-      'Tune aim assistance and recoil control for your preferred feel.',
+      'Tune mapping scriptsance and recoil control for your preferred feel.',
       'Review weapon handling and target tracking options.',
       'Adjust movement and timing for close-range encounters.',
     ],
   },
   {
-    id: 'bodycam-esp',
+    id: 'PoE-esp',
     title: 'Vision & ESP',
-    image: BODYCAM_RAID_IMAGE_URLS[1],
-    imageAlt: 'Bodycam tactical gameplay screenshot',
+    image: POE_MAP_IMAGE_URLS[1],
+    imageAlt: 'Path of Exile tactical gameplay screenshot',
     tag: 'Vision',
     points: [
       'Use player and distance indicators to read nearby activity.',
@@ -36,10 +36,10 @@ export const productGalleryCards: ProductGalleryCard[] = [
     ],
   },
   {
-    id: 'bodycam-world-esp',
+    id: 'PoE-world-esp',
     title: 'Tactical & Map Intel',
-    image: BODYCAM_RAID_IMAGE_URLS[2],
-    imageAlt: 'Bodycam in-raid tactical view',
+    image: POE_MAP_IMAGE_URLS[2],
+    imageAlt: 'Path of Exile in-raid tactical view',
     tag: 'Tactics',
     points: [
       'Review map routes, cover, and useful sightlines.',

@@ -36,6 +36,7 @@ import { blogPostPath, normalizeInternalPath, ROUTES } from '../../utils/path';
 import { resolveBlogAuthor } from '../../data/authors';
 import { resolveBlogOgImage } from '../../data/blog/covers';
 import { absoluteAssetUrl } from '../../config/seo';
+import { getBlogPostMeta } from '../../config/blogPostMeta';
 
 export function getStaticPaths() {
   return getAllBlogSlugs().map((slug) => ({ params: { slug } }));
@@ -54,8 +55,9 @@ const thinBlogDuplicate = Boolean(blogCanonicalTo);
 
 const authorProfile = resolveBlogAuthor(post.author, post.slug);
 
-const metaTitle = fitMetaTitle(post.title, '');
-const metaDescription = fitMetaDescription(post.desc);
+const curatedMeta = getBlogPostMeta(post.slug);
+const metaTitle = fitMetaTitle(curatedMeta?.title ?? post.seoTitle ?? post.title, '');
+const metaDescription = fitMetaDescription(curatedMeta?.description ?? post.desc);
 
 const postPath = `/blog/${post.slug}/`;
 const breadcrumbs = [
@@ -72,10 +74,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/(?:buybodycamcheats\.net|www\.buybodycamcheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?buybodycamcheats\.net/, '');
+    .replace(/(https:\/\/(?:poecheats\.net|www\.poecheats\.net)[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/(?:www\.)?poecheats\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://buybodycamcheats.net${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://poecheats.net${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -149,7 +151,7 @@ const jsonLd = [
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.imageAlt ?? `${post.title} — bodycam Cheats ESP and aim assist gameplay screenshot`}
+              alt={post.imageAlt ?? `${post.title} — Path of Exile ESP and mapping screenshot`}
               width={960}
               height={540}
               loading="eager"
@@ -158,17 +160,26 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `bodycam cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at buybodycamcheats.net.`}
+              {post.imageAlt ?? `PoE cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at poecheats.net.`}
             </figcaption>
           </figure>
 
-          {post.supportOf && (
+          {thinBlogDuplicate && blogCanonicalTo && (
             <p class="mb-4 rounded-lg border border-border bg-muted/40 px-4 py-3 text-sm text-muted-foreground">
-              Primary guide:{' '}
+              Shorter companion page — search engines should use the primary guide:{' '}
+              <a href={blogCanonicalTo} class="font-medium text-primary hover:underline">
+                {blogCanonicalTo.replace(/^\/blog\/|\/$/g, '').replace(/-/g, ' ')}
+              </a>
+              .
+            </p>
+          )}
+          {post.supportOf && !thinBlogDuplicate && (
+            <p class="mb-4 rounded-lg border border-border bg-muted/40 px-4 py-3 text-sm text-muted-foreground">
+              Related primary guide:{' '}
               <a href={post.supportOf} class="font-medium text-primary hover:underline">
                 {post.supportOf.replace(/^\/blog\/|\/$/g, '').replace(/-/g, ' ')}
               </a>
-              . This page complements that guide for related searches; it uses its own canonical URL.
+              .
             </p>
           )}
 
@@ -244,7 +255,7 @@ const jsonLd = [
           <p class="blog-article__outro">{editorOutro}</p>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('bodycam')} variant="primary" aria-label={t.ui.checkoutAria}>
+            <Button as="a" href={checkoutPath('poe')} variant="primary" aria-label={t.ui.checkoutAria}>
               Finish article checkout
               <Icon name="arrowRight" size={17} />
             </Button>

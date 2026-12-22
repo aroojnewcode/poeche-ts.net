@@ -4,9 +4,18 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const src = path.join(root, 'assets/brand-logo.png');
+const srcCandidates = ['assets/poe-logo-source.png', 'assets/brand-logo.png'];
+const src =
+  srcCandidates.map((rel) => path.join(root, rel)).find((p) => {
+    try {
+      readFileSync(p);
+      return true;
+    } catch {
+      return false;
+    }
+  }) ?? path.join(root, srcCandidates[0]);
 
-/** Strip near-black pixels so the mark works on any page background. */
+/** Strip near-white / near-black matte so the mark works on any page background. */
 async function logoWithTransparentBg(inputPath) {
   const { data, info } = await sharp(inputPath)
     .ensureAlpha()
@@ -14,12 +23,15 @@ async function logoWithTransparentBg(inputPath) {
     .toBuffer({ resolveWithObject: true });
 
   const { width, height, channels } = info;
-  const threshold = 28;
+  const whiteFloor = 232;
+  const blackCeil = 28;
   for (let i = 0; i < data.length; i += channels) {
     const r = data[i];
     const g = data[i + 1];
     const b = data[i + 2];
-    if (r <= threshold && g <= threshold && b <= threshold) {
+    if (r >= whiteFloor && g >= whiteFloor && b >= whiteFloor) {
+      data[i + 3] = 0;
+    } else if (r <= blackCeil && g <= blackCeil && b <= blackCeil) {
       data[i + 3] = 0;
     }
   }
@@ -49,6 +61,12 @@ async function resizeLogo(pngPipeline, size, fill = 1.12) {
 }
 
 const base = await logoWithTransparentBg(src);
+const siteLogoDir = path.join(root, 'public/images');
+await base
+  .clone()
+  .resize(512, 512, { fit: 'inside', background: { r: 0, g: 0, b: 0, alpha: 0 } })
+  .png()
+  .toFile(path.join(siteLogoDir, 'poe-logo-transparent.png'));
 await base.clone().toFile(path.join(root, 'public/forum-logo.png'));
 await base
   .clone()
@@ -102,7 +120,7 @@ writeFileSync(path.join(root, 'public/favicon.ico'), pngToIco([p16, p32, p48]));
 
 const mark128 = await (await resizeLogo(base, 128)).png().toBuffer();
 const png64 = mark128.toString('base64');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="bodycam Cheats">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="PoE Cheats">
   <image href="data:image/png;base64,${png64}" width="128" height="128"/>
 </svg>
 `;

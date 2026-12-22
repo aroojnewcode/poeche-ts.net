@@ -1,4 +1,4 @@
-const storagePrefix = 'bodycam-cheats-bodycam-cheats-forum-vote:';
+const storagePrefix = 'path-of-exile-cheats-path-of-exile-cheats-forum-vote:';
 
 export function initForumVotes(): void {
   document.querySelectorAll<HTMLElement>('[data-forum-card], [data-forum-vote]').forEach((post) => {

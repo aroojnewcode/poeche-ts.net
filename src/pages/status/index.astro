@@ -8,6 +8,8 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Icon from '../../components/icons/Icon.astro';
 import {
   LIVE_STATUS_HEADLINE,
+  LIVE_STATUS_LAST_VERIFIED,
+  LIVE_STATUS_GAME_BUILD_NOTE,
   LIVE_STATUS_OVERALL,
   LIVE_STATUS_PRODUCTS,
   STATUS_LABEL,
@@ -46,7 +48,9 @@ const overallLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
           </div>
           <h1 class="section-header__title">{pageH1}</h1>
           <p class="section-header__subtitle">{LIVE_STATUS_HEADLINE}</p>
-          <p class="live-status-checked text-sm text-muted-foreground">Availability is maintained manually. Ask support for the latest verification before purchase.</p>
+          <p class="live-status-checked text-sm text-muted-foreground">
+            Last verified: {LIVE_STATUS_LAST_VERIFIED}. {LIVE_STATUS_GAME_BUILD_NOTE}
+          </p>
           <p class="text-sm text-muted-foreground">
             Buyer feedback: <a href="/reviews/" class="font-medium text-primary hover:underline">read customer reviews</a> on Lite, Pro, and utilities.
           </p>
@@ -70,7 +74,7 @@ const overallLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
         </div>
 
         <p class="mt-8 text-sm leading-relaxed text-muted-foreground">
-          A status label is not a live compatibility test or a safety guarantee. After a Bodycam update,
+          A status label is not a live compatibility test or a safety guarantee. After a Path of Exile update,
           ask support whether your product supports the current build before launching it. Offline means the product is unavailable.
         </p>
 

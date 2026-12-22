@@ -18,20 +18,20 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — on-domain bodycam shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — on-domain PoE shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('bodycam-shot-5')),
-  vehicleEsp: fromMedia(blogMediaById('bodycam-shot-4')),
-  combatOverlay: fromMedia(blogMediaById('bodycam-shot-2')),
-  aimbotFov: fromMedia(blogMediaById('bodycam-shot-6')),
-  airEsp: fromMedia(blogMediaById('bodycam-shot-1')),
-  groundEsp: fromMedia(blogMediaById('bodycam-shot-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('bodycam-shot-7')),
-  hackResults: fromMedia(blogMediaById('bodycam-shot-2')),
-  menuVisuals: fromMedia(blogMediaById('bodycam-shot-3')),
-  menuWorld: fromMedia(blogMediaById('bodycam-shot-5')),
-  menuAimbot: fromMedia(blogMediaById('bodycam-shot-6')),
-  menuMisc: fromMedia(blogMediaById('bodycam-shot-1')),
+  espMapOverlay: fromMedia(blogMediaById('poe-gameplay-5')),
+  vehicleEsp: fromMedia(blogMediaById('poe-gameplay-4')),
+  combatOverlay: fromMedia(blogMediaById('poe-gameplay-2')),
+  aimbotFov: fromMedia(blogMediaById('poe-gameplay-6')),
+  airEsp: fromMedia(blogMediaById('poe-gameplay-1')),
+  groundEsp: fromMedia(blogMediaById('poe-gameplay-3')),
+  mapOverlayIcon: fromMedia(blogMediaById('poe-gameplay-7')),
+  hackResults: fromMedia(blogMediaById('poe-gameplay-2')),
+  menuVisuals: fromMedia(blogMediaById('poe-gameplay-3')),
+  menuWorld: fromMedia(blogMediaById('poe-gameplay-5')),
+  menuAimbot: fromMedia(blogMediaById('poe-gameplay-6')),
+  menuMisc: fromMedia(blogMediaById('poe-gameplay-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

@@ -12,7 +12,7 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/buy-guide/', label: 'Subscription worth it?' },
       { href: '/blog/lite-vs-pro/', label: 'Lite vs Pro' },
-      { href: '/products/bodycam-cheats/', label: 'Products hub' },
+      { href: '/products/path-of-exile-cheats/', label: 'Products hub' },
       { href: '/status/', label: 'Loader status' },
       { href: '/blog/use-codes/', label: 'After checkout setup' },
     ],
@@ -22,21 +22,21 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     title: 'ESP, aim & map',
     links: [
       { href: '/blog/esp/', label: 'ESP guide' },
-      { href: '/blog/aimbot/', label: 'Soft aim' },
-      { href: '/blog/bodycam-combat-assist-esp-explained/', label: 'Aim + ESP overview' },
+      { href: '/blog/aimbot/', label: 'Auto-loot scripts' },
+      { href: '/blog/PoE-combat-assist-esp-explained/', label: 'Aim + ESP overview' },
       { href: '/blog/map-overlay/', label: 'Map overlay' },
-      { href: '/products/bodycam-cheats/lite/', label: 'Buy Lite ESP' },
-      { href: '/products/bodycam-cheats/pro/', label: 'Buy Pro' },
+      { href: '/products/path-of-exile-cheats/lite/', label: 'Buy Lite ESP' },
+      { href: '/products/path-of-exile-cheats/pro/', label: 'Buy Pro' },
     ],
   },
   {
     id: 'safety',
-    title: 'Safety & anti-cheat',
+    title: 'Safety & GGG enforcement',
     links: [
-      { href: '/blog/are-bodycam-cheats-safe/', label: 'Ban risk before buy' },
+      { href: '/blog/are-path-of-exile-cheats-safe/', label: 'Ban risk before buy' },
       { href: '/status/', label: 'status page' },
       { href: '/blog/patch-day/', label: 'Patch day' },
-      { href: '/blog/eac-error/', label: 'anti-cheat errors' },
+      { href: '/blog/eac-error/', label: 'GGG enforcement errors' },
     ],
   },
   {
@@ -44,9 +44,9 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     title: 'HWID & accounts',
     links: [
       { href: '/blog/hwid/', label: 'HWID guide' },
-      { href: '/products/bodycam-cheats/hwid-spoofer/', label: 'HWID spoofer' },
-      { href: '/products/bodycam-cheats/ugc/', label: 'UGC appeals' },
-      { href: '/blog/bodycam-accounts/', label: 'Accounts after ban' },
+      { href: '/products/path-of-exile-cheats/hwid-spoofer/', label: 'HWID spoofer' },
+      { href: '/products/path-of-exile-cheats/ugc/', label: 'UGC appeals' },
+      { href: '/blog/PoE-accounts/', label: 'Accounts after ban' },
     ],
   },
 ];

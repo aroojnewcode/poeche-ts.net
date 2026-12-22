@@ -3,8 +3,8 @@ export const editorialStandardsSection = {
   id: 'editorial-standards',
   heading: 'How we write guides',
   paragraphs: [
-    'Our guides explain the features listed on this site and the setup questions buyers commonly ask. Product availability can change after a Bodycam update, so check the status page and confirm with support before purchase.',
-    'We document what each tier ships, when to pause after bodycam team patches, and where ban or HWID risk is real. We do not claim “undetected forever” or guaranteed unbans.',
+    'Our guides explain the features listed on this site and the setup questions buyers commonly ask. Product availability can change after a Path of Exile update, so check the status page and confirm with support before purchase.',
+    'We document what each tier ships, when to pause after GGG patches, and where ban or HWID risk is real. We do not claim “undetected forever” or guaranteed unbans.',
     'Screenshots are illustrative. Confirm the current module list, system requirements, and supported game version with support before purchase.',
   ],
 };
@@ -30,7 +30,7 @@ export const contactTrustSection = {
   id: 'contact',
   heading: 'Contact & corrections',
   paragraphs: [
-    'Report a factual error in a guide: open Discord support from /support/ with the article URL and what changed after a bodycam patch.',
+    'Report a factual error in a guide: open Discord support from /support/ with the article URL and what changed after a PoE patch.',
     'We date “last verified” banners on key guides when loader behavior or tier modules change—not for every typo fix.',
   ],
 };

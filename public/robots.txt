@@ -31,7 +31,7 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://buybodycamcheats.net/sitemap-index.xml
+Sitemap: https://poecheats.net/sitemap-index.xml
 
-# LLM site map: https://buybodycamcheats.net/llms.txt
-# RSS: https://buybodycamcheats.net/rss.xml
+# LLM site map: https://poecheats.net/llms.txt
+# RSS: https://poecheats.net/rss.xml

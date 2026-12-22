@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const source = process.argv[2] ?? 'https://buybodycamcheats.net/about/';
+const source = process.argv[2] ?? 'https://poecheats.net/about/';
 let html;
 
 if (fs.existsSync(source)) {
@@ -26,7 +26,7 @@ const signals = [
   { id: 'contact-email', ok: /mailto:|support@/i.test(html) },
   {
     id: 'author-or-org',
-    ok: /Jamie Cole|Riley Nguyen|Alex Mercer|bodycam Cheats Editorial|@type":"Person"|@type":"Organization"/i.test(
+    ok: /Jamie Cole|Riley Nguyen|Alex Mercer|PoE Cheats Editorial|@type":"Person"|@type":"Organization"/i.test(
       html,
     ),
   },

@@ -7,18 +7,18 @@ const BY_TAG: Record<string, string[]> = {
     'Nothing here is copy-paste from the menu; it is what support actually tells people in Discord.',
   ],
   Guides: [
-    'Started as a checklist I send friends who panic-buy before checking anti-cheat status.',
+    'Started as a checklist I send friends who panic-buy before checking GGG enforcement status.',
     'If one section feels obvious, skip it — I split steps so nervous first-timers do not miss a cold reboot.',
     'Updated whenever a buyer DMs “loader says offline” for the third time that week.',
   ],
   Keywords: [
     'Search-term post, but the steps are the same ones I used on my alt account.',
-    'Short on hype on purpose. Packed official servers punish lazy setup.',
+    'Short on hype on purpose. Packed trade leagues punish lazy setup.',
     'Paired with the longer guide linked up top so you are not stuck in filler.',
   ],
   Updates: [
     'Patch-week scribbles — read the status line before you treat any screenshot as current.',
-    'bodycam team moves fast; dates in here track when we last re-tested, not when the meme started.',
+    'PoE team moves fast; dates in here track when we last re-tested, not when the meme started.',
   ],
 };
 
@@ -28,13 +28,13 @@ const BY_SLUG: Record<string, string> = {
   'lite-vs-pro':
     'Old tier comparison kept for redirects — use the feature overview and products hub for what ships today.',
   'patch-day':
-    'The checklist lives on my second monitor every time bodycam team drops a patch.',
+    'The checklist lives on my second monitor every time PoE team drops a patch.',
   skins:
     'Skin preview is client-only — learned that the awkward way streaming to two viewers.',
   hwid:
-    'Spoof flow here matches what support made me do on a ticket, not a YouTube montage.',
-  esp: 'ESP distances in the screenshots are what I run on community servers, not max-range clutter.',
-  'are-bodycam-cheats-safe':
+    'Spoof flow here maps what support made me do on a ticket, not a YouTube montage.',
+  esp: 'ESP distances in the screenshots are what I run on private leagues, not max-range clutter.',
+  'are-path-of-exile-cheats-safe':
     'No “safe forever” claim — this is the honest talk we give before checkout, not after a ban.',
 };
 

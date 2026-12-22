@@ -22,49 +22,54 @@ export const STATUS_LABEL: Record<StatusLevel, string> = {
 export const LIVE_STATUS_OVERALL: StatusLevel = 'updating';
 
 export const LIVE_STATUS_HEADLINE =
-  'Confirm current Bodycam compatibility and availability with support before purchase.';
+  'Confirm current Path of Exile compatibility and availability with support before purchase.';
+
+/** Shown on /status/ for transparency after GGG patches (update manually). */
+export const LIVE_STATUS_LAST_VERIFIED = 'Dec 22, 2026';
+export const LIVE_STATUS_GAME_BUILD_NOTE =
+  'Last reviewed after Path of Exile 3.x / league client updates — rebuild timing varies; always read the banner before mapping.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'bodycam Lite',
+    name: 'PoE Lite',
     status: 'updating',
-    detail: 'Player ESP, map overlay, FOV',
-    href: '/products/bodycam-cheats/lite/',
+    detail: 'Monster ESP, map reveal, radar',
+    href: '/products/path-of-exile-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'bodycam Pro',
+    name: 'PoE Pro',
     status: 'updating',
-    detail: 'Soft aim + full Lite stack',
-    href: '/products/bodycam-cheats/pro/',
+    detail: 'Auto-loot, auto-flask + Lite ESP',
+    href: '/products/path-of-exile-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
     status: 'updating',
     detail: 'Local cosmetic preview',
-    href: '/products/bodycam-cheats/unlock-all/',
+    href: '/products/path-of-exile-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
     status: 'updating',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/bodycam-cheats/hwid-spoofer/',
+    href: '/products/path-of-exile-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
     status: 'updating',
     detail: 'Appeal workspace tools',
-    href: '/products/bodycam-cheats/ugc/',
+    href: '/products/path-of-exile-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
     status: 'updating',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/bodycam-cheats/utilities/',
+    href: '/products/path-of-exile-cheats/utilities/',
   },
 ];

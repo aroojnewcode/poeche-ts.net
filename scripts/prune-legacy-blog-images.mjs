@@ -1,6 +1,6 @@
 /**
  * Remove legacy BF6-era blog derivatives from public/ and dist/.
- * Keep current bodycam masters (bodycam-*, gallery-*).
+ * Keep current PoE masters (PoE-*, gallery-*).
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,7 +10,7 @@ const roots = [
   path.resolve('dist/images/blog'),
 ];
 
-const KEEP_PREFIXES = ['bodycam-', 'gallery-'];
+const KEEP_PREFIXES = ['PoE-', 'gallery-'];
 
 let removed = 0;
 for (const dir of roots) {
@@ -23,4 +23,4 @@ for (const dir of roots) {
   }
 }
 
-console.log(`Pruned ${removed} legacy blog image file(s) (kept bodycam-* / gallery-*).`);
+console.log(`Pruned ${removed} legacy blog image file(s) (kept PoE-* / gallery-*).`);

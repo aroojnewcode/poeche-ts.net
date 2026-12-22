@@ -1,6 +1,6 @@
 # PageSpeed Insights — live field data
 
-**Target URL:** https://buybodycamcheats.net/
+**Target URL:** https://poecheats.net/
 
 ## Attempts (2026-12-12)
 
@@ -11,12 +11,12 @@
 
 ## What to run after deploy
 
-1. Open [PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fbuybodycamcheats.net%2F) and run **Mobile** and **Desktop**.
+1. Open [PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fpoecheats.net%2F) and run **Mobile** and **Desktop**.
 2. Record **Origin** and **URL** CrUX (field) when available, plus lab LCP/FCP/INP/CLS.
 3. Optional API (with key):
 
 ```bash
-curl.exe "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https://buybodycamcheats.net/&strategy=mobile&key=YOUR_KEY"
+curl.exe "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https://poecheats.net/&strategy=mobile&key=YOUR_KEY"
 ```
 
 ## Local lab (not production)

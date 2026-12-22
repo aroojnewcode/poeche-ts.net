@@ -2,7 +2,7 @@
 export function catalogCardTitle(slug: string, fallback: string): string {
   switch (slug) {
     case 'elite':
-      return 'Bodycam cheats';
+      return 'Path of Exile cheats';
     case 'hwid-spoofer':
       return 'HWID Spoofer';
     case 'ugc':
@@ -29,7 +29,7 @@ export function catalogCardEyebrow(slug: string, fallback?: string): string {
     case 'lite':
       return 'Awareness';
     case 'pro':
-      return 'Aim assist';
+      return 'combat helper';
     case 'unlock-all':
       return 'Cosmetic';
     default:
@@ -40,13 +40,13 @@ export function catalogCardEyebrow(slug: string, fallback?: string): string {
 export function catalogCardDesc(slug: string, fallback: string): string {
   switch (slug) {
     case 'elite':
-      return 'ESP, aim assist, map overlay and PvP helpers in one suite.';
+      return 'ESP, combat helper, map overlay and PvP helpers in one suite.';
     case 'hwid-spoofer':
       return 'Rotate hardware IDs after a anti-cheat flag.';
     case 'ugc':
       return 'Structured appeals for Windows PC holds and account bans.';
     case 'lite':
-      return 'Player ESP, map overlay and FOV without aim assist.';
+      return 'monster ESP, map overlay and FOV without combat helper.';
     case 'pro':
       return 'Soft aim and profiles on top of every Lite module.';
     case 'unlock-all':

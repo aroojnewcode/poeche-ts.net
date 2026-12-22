@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  bodycam: 'bodycam',
+  poe: 'poe',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -23,40 +23,41 @@ function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProd
   if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
     return CHECKOUT_SLUG_TO_PRODUCT[product];
   }
-  return 'bodycam';
+  if (product === 'PoE' || product === 'bodycam') return 'poe';
+  return 'poe';
 }
 
 /** Direct Zadeyo URL for Get access / Buy buttons. */
-export function checkoutPath(product: CheckoutProduct | string = 'bodycam'): string {
+export function checkoutPath(product: CheckoutProduct | string = 'poe'): string {
   return CHECKOUT[resolveCheckoutProduct(product)];
 }
 
 /** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
-export function checkoutHopPath(product: CheckoutProduct | string = 'bodycam'): string {
+export function checkoutHopPath(product: CheckoutProduct | string = 'poe'): string {
   const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
 /** Alias — same as checkoutHopPath. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'bodycam'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'poe'): string {
   return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'bodycam'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'poe'): string {
   return CHECKOUT[product];
 }
 
-/** default bodycam tier checkout (Zadeyo). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('bodycam');
+/** default PoE tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('poe');
 
-/** Map internal product slugs to the primary Novaxware checkout (all buy CTAs). */
+/** Map internal product slugs to the primary checkout (all buy CTAs). */
 export function checkoutForSlug(_slug: string): string {
   if (_slug === 'ugc') return checkoutPath('ugc');
   if (_slug === 'cloud-dma') return checkoutPath('cloudDma');
   if (_slug === 'unlock-all' || _slug === 'skin-changer') return checkoutPath('skinChanger');
   if (_slug === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
-  return checkoutPath('bodycam');
+  return checkoutPath('poe');
 }
 
 /** Resolve blog CTA or legacy href values to on-site /go/* hops (never expose affiliate host in HTML). */
@@ -64,10 +65,10 @@ export function resolveCheckoutHref(href: string): string {
   const normalized = href.startsWith('/') ? href : `/${href}`;
   const goMatch = normalized.match(/^\/go\/([^/]+)\/?$/);
   if (goMatch) {
-    const slug = goMatch[1];
+    const slug = goMatch[1].toLowerCase();
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'bodycam') return checkoutPath('bodycam');
+    if (slug === 'poe' || slug === 'bodycam') return checkoutPath('poe');
   }
 
   if (!href.startsWith('http')) {
@@ -93,13 +94,10 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('bodycam-novaxware') ||
-    href.includes('%2Fproducts%2Fbodycam-novaxware') ||
-    href.includes('bodycam-cheats') ||
-    href.includes('%2Fproducts%2Fbodycam') ||
-    href.includes('/products/bodycam')
+    href.includes('%2Fproducts%2Fpath-of-exile') ||
+    href.includes('/products/path-of-exile')
   ) {
-    return checkoutPath('bodycam');
+    return checkoutPath('poe');
   }
 
   return href;

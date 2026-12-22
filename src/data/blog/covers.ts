@@ -1,11 +1,11 @@
-import { BODYCAM_IMAGE_URLS } from '../bodycamImageUrls';
+import { POE_IMAGE_URLS } from '../poeImageUrls';
 
 /**
  * Blog card covers — same three in-raid masters as product flip cards only.
- * (Hero carousel and article bodies use bodycam-shot / bodycam-operator assets.)
+ * (Hero carousel and article bodies use PoE-shot / PoE-operator assets.)
  */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  ...BODYCAM_IMAGE_URLS,
+  ...POE_IMAGE_URLS,
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -22,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `${title} — bodycam cheat guide screenshot on PC`;
+  return `${title} — PoE cheat guide screenshot on PC`;
 }
 
 export function resolveBlogOgImage(image: string): string {

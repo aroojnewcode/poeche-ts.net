@@ -82,7 +82,7 @@ types.includes('WebSite') && types.includes('Organization')
   ? pass('robots-ai', 'robots.txt AI + /go/ rules')
   : fail('robots-ai', 'robots.txt AI + /go/ rules');
 
-llms.includes('buybodycamcheats.net') && !/buybodycamcheats\.org/.test(llms) && !/cheats-bodycam\.net/.test(llms)
+llms.includes('poecheats.net') && !/poecheats\.org/.test(llms) && !/cheats-PoE\.net/.test(llms)
   ? pass('llms', 'llms.txt canonical domain')
   : fail('llms', 'llms.txt canonical domain');
 
@@ -93,7 +93,7 @@ llms.includes('buybodycamcheats.net') && !/buybodycamcheats\.org/.test(llms) && 
 !home.includes('name="keywords"') ? pass('no-kw', 'No meta keywords') : fail('no-kw', 'Meta keywords present');
 
 // Product sample schema
-const lite = readHtml('products/bodycam-cheats/lite/index.html');
+const lite = readHtml('products/path-of-exile-cheats/lite/index.html');
 jsonLdTypes(lite).some((t) => t === 'Product' || t === 'SoftwareApplication')
   ? pass('schema-product', 'Product schema on Lite page')
   : fail('schema-product', 'Product schema on Lite page', jsonLdTypes(lite).join(', '));
@@ -131,7 +131,7 @@ const fullReport = [
   '',
   `## SEO Health Score: **${healthScore}/100** (automated subset)`,
   '',
-  'Business type detected: **E-commerce / software utilities** (bodycam cheats SaaS-style catalog).',
+  'Business type detected: **E-commerce / software utilities** (PoE cheats SaaS-style catalog).',
   '',
   '### Issue register',
   '',

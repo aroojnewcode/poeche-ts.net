@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://buybodycamcheats.net,
+ * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://poecheats.net,
  * 302 /go/* checkout hops, then static assets.
  * Requires assets.run_worker_first = true so this runs before index.html is served.
  */
@@ -9,11 +9,11 @@ export interface Env {
   ASSETS: Fetcher;
 }
 
-const CANONICAL_HOST = 'buybodycamcheats.net';
+const CANONICAL_HOST = 'poecheats.net';
 /** Alternate domains → 301 to CANONICAL_HOST (do not list the canonical host itself). */
 const LEGACY_HOSTS = new Set([
-  'buybodycamcheats.org',
-  'www.buybodycamcheats.org',
+  'poecheats.org',
+  'www.poecheats.org',
   'getrobruncheats.net',
   'www.getrobruncheats.net',
   'reddead2cheats.net',

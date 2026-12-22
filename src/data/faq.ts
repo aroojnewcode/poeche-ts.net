@@ -31,8 +31,8 @@ function link(text: string, href: string): string {
 }
 /** Plain tier names, avoid repeating the same anchor text across many FAQ answers. */ const lite = "Lite";
 const pro = "Pro";
-const productsHub = link("bodycam cheat products hub", ROUTES.products);
-const productsHubAlt = link("main bodycam products catalog", ROUTES.products);
+const productsHub = link("PoE cheat products hub", ROUTES.products);
+const productsHubAlt = link("main PoE products catalog", ROUTES.products);
 const productsHubGuides = link(
   "tier pages on the products hub",
   ROUTES.products,
@@ -45,25 +45,25 @@ const hwidAlt = link(
 const ugc = link("UGC appeal workspace", productPath("ugc"));
 const ugcAlt = link("UGC ban-appeal tool page", productPath("ugc"));
 const ugcInit = link("UGC recovery options", productPath("ugc"));
-const skin = link("bodycam skin changer", "/go/skin-changer/");
+const skin = link("PoE skin changer", "/go/skin-changer/");
 const skinAlt = link("Pro tier (combat modules)", productPath("pro"));
 const faqPage = link("pre-purchase FAQ hub", ROUTES.faq);
 const faqPageAlt = link("complete buying FAQ index", ROUTES.faq);
-const blog = link("bodycam buy guides archive", ROUTES.blog);
+const blog = link("PoE buy guides archive", ROUTES.blog);
 const litePage = link("Lite ESP and map overlay tier page", ROUTES.productsLite);
-const proPage = link("Pro combat assist tier page", ROUTES.productsPro);
+const proPage = link("Pro mapping scripts tier page", ROUTES.productsPro);
 const guideFeatures = link(
-  "bodycam cheats features guide",
+  "PoE cheats features guide",
   blogPostPath("features"),
 );
 const guideLiteVsPro = link("Lite vs Pro guide", blogPostPath("lite-vs-pro"));
 const guideEsp = link("ESP and map overlay setup guide", blogPostPath("esp"));
 const guidePatch = link(
-  "bodycam patch day checklist",
+  "PoE patch day checklist",
   blogPostPath("patch-day"),
 );
 const guideBuy = link(
-  "is a bodycam cheat subscription worth it",
+  "is a PoE cheat subscription worth it",
   blogPostPath("buy-guide"),
 );
 const guideExternal = link("external cheat guide", blogPostPath("external"));
@@ -80,18 +80,18 @@ const guideHwid = link(
   blogPostPath("hwid"),
 );
 const guideEacInit = link(
-  "anti-cheat failed to initialize troubleshooting guide",
+  "GGG client failed to initialize troubleshooting guide",
   blogPostPath("anti-cheat-error"),
 );
-const guideAimbot = link("combat assist and aim assist guide", blogPostPath("aimbot"));
+const guideAimbot = link("auto-loot and mapping scripts guide", blogPostPath("aimbot"));
 export const siteFaqs: SiteFaqItem[] = [
   {
     id: "status",
     topic: "setup",
     icon: "faqStatus",
-    q: "Where do I check if bodycam cheats are online?",
+    q: "Where do I check if PoE cheats are online?",
     a: a(
-      "The status line is on buybodycamcheats.net and in the Discord #status channel. Always check it after a bodycam update, a major patch, or a anti-cheat update.",
+      "The status line is on poecheats.net and in the Discord #status channel. Always check it after a PoE update, a major patch, or a GGG enforcement update.",
     ),
   },
   {
@@ -100,16 +100,25 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqAfterBuy",
     q: "What happens after I buy?",
     a: a(
-      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching bodycam, and start the loader before the game so anti-cheat sees a clean launch order.",
+      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching PoE, and start the loader before the game so GGG enforcement sees a clean launch order.",
     ),
   },
   {
     id: "ban-risk",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Can I get banned using bodycam cheats?",
+    q: "Can I get banned using PoE cheats?",
     a: a(
-      "Yes, any third-party software carries risk. anti-cheat, server-side checks and admin reports all evolve, and bodycam bans can follow your Windows PC account and hardware. Read the current status and accept the risk before use.",
+      "Yes, any third-party software carries risk. GGG enforcement, server-side checks and admin reports all evolve, and PoE bans can follow your Windows PC account and hardware. Read the current status and accept the risk before use.",
+    ),
+  },
+  {
+    id: "poe-2",
+    topic: "setup",
+    icon: "faqPlatforms",
+    q: "Do these cheats work in Path of Exile 2?",
+    a: a(
+      "Products on poecheats.net target the original Path of Exile (PoE 1) PC client. Path of Exile 2 is a separate game with its own patches and enforcement—do not assume the same loader, license or modules work there. Ask support before buying if your goal is PoE 2.",
     ),
   },
   {
@@ -118,7 +127,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqPlatforms",
     q: "Which platforms are supported?",
     a: a(
-      "bodycam on Windows PC for PC, Windows 10/11 64-bit only. bodycam console editions, macOS and Linux are not supported.",
+      "PoE on Windows PC for PC, Windows 10/11 64-bit only. PoE console editions, macOS and Linux are not supported.",
     ),
   },
   {
@@ -135,22 +144,22 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqProductsPage",
     q: "Where are products and utilities listed?",
-    a: `${productsHub} lists ${link("bodycam Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
+    a: `${productsHub} lists ${link("PoE Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
   },
   {
     id: "what-is-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What is bodycam ESP and what does it show?",
-    a: `Player ESP draws boxes, names, stamina, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, ziplines, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add aim assist on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
+    q: "What is PoE ESP and what does it show?",
+    a: `monster ESP draws boxes, names, energy shield, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, map transitions, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add mapping scripts on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
     scopes: ["lite", "pro"],
   },
   {
     id: "esp-vs-scripts",
     topic: "esp",
     icon: "faqEspVsScripts",
-    q: "What is the difference between ESP and combat assist?",
-    a: `ESP and map overlay are information overlays, they never move your mouse. Combat assist, Aim assist and Shot timing assist are aim assist modules on ${pro} and ${pro}. You can run ESP-only on ${lite} and keep a much quieter footprint in a match.`,
+    q: "What is the difference between ESP and mapping scripts?",
+    a: `ESP and map overlay are information overlays, they never move your mouse. mapping scripts, mapping scripts and attack timing helper are mapping scripts modules on ${pro} and ${pro}. You can run ESP-only on ${lite} and keep a much quieter footprint in a match.`,
   },
   {
     id: "which-tier-esp",
@@ -164,23 +173,23 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "which-tier-scripts",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "Which tier includes Combat assist and Shot timing assist?",
-    a: `${pro} ships aim assist / precision combat assist, target select, strike timing helpers and shot timing assist. ${pro} includes everything in Pro plus objective helpers and Skin unlock. ${lite} has no aim assist, it is overlay only.`,
+    q: "Which tier includes mapping scripts and attack timing helper?",
+    a: `${pro} ships auto-loot, flask scripts, loot filters and skill-timing helpers. Elite includes everything in Pro plus league mechanic highlights and skin preview. ${lite} has no automation modules—it is ESP and map overlay only.`,
     scopes: ["pro"],
   },
   {
     id: "aim-modes",
     topic: "scripts",
     icon: "faqEspVsScripts",
-    q: "Combat assist or Aim assist, which should I use?",
-    a: `Hard combat assist snaps aim and shot placement more aggressively and looks obvious in replays. Aim assist only nudges shot placement toward the target with smoothing, which looks closer to a human. Start with Aim assist, a small FOV and a humanized smoothing value. See the ${guideAimbot}.`,
+    q: "mapping scripts or mapping scripts, which should I use?",
+    a: `Hard mapping scripts snaps aim and shot placement more aggressively and looks obvious in replays. mapping scripts only nudges shot placement toward the target with smoothing, which looks closer to a human. Start with mapping scripts, a small FOV and a humanized smoothing value. See the ${guideAimbot}.`,
     scopes: ["pro"],
   },
   {
     id: "no-shot timing",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "How does shot timing assist work in bodycam?",
+    q: "How does attack timing helper work in PoE?",
     a: `Availability and behavior depend on the current Pro build. Ask support whether shot-timing controls are included, then test one setting at a time in a low-pressure session. No setting removes account risk.`,
     scopes: ["pro"],
   },
@@ -210,18 +219,18 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "undetected",
     topic: "safety",
     icon: "faqUndetected",
-    q: "Are bodycam cheats guaranteed?",
+    q: "Are PoE cheats guaranteed?",
     a: a(
-      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each Bodycam update and understand the account risk before use.",
+      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each Path of Exile update and understand the account risk before use.",
     ),
   },
   {
     id: "esp-safer",
     topic: "safety",
     icon: "faqEspSafer",
-    q: "Is ESP-only safer than combat assist?",
+    q: "Is ESP-only safer than mapping scripts?",
     a: a(
-      "ESP is quieter than an obvious combat assist or perfect green-timing pattern in a replay, but it is still a cheat. Opponents, clips and anti-cheat do not ignore overlays because aim assist is off. Conservative presets and sensible reaction timing reduce reports.",
+      "ESP is quieter than an obvious mapping scripts or perfect green-timing pattern in a replay, but it is still a cheat. Opponents, clips and GGG enforcement do not ignore overlays because mapping scripts is off. Conservative presets and sensible reaction timing reduce reports.",
     ),
   },
   {
@@ -237,14 +246,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "safety",
     icon: "faqHwidWhen",
     q: "Do I need a new account and a spoofer after an game ban?",
-    a: `Usually both: a new Windows PC account with bodycam, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    a: `Usually both: a new Windows PC account with PoE, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: "ugc-what",
     topic: "products",
     icon: "faqUgcWhat",
     q: "What is UGC?",
-    a: `${ugc} (Unban & Governance Control) is an appeal workspace for anti-cheat and game bans and Windows PC restrictions, custom workflows and case tracking, not a guaranteed unban service.`,
+    a: `${ugc} (Unban & Governance Control) is an appeal workspace for GGG enforcement and game bans and Windows PC restrictions, custom workflows and case tracking, not a guaranteed unban service.`,
     scopes: ["ugc"],
   },
   {
@@ -259,15 +268,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "external-loader",
     topic: "products",
     icon: "faqExternalLoader",
-    q: "Is the loader injected into the bodycam install?",
-    a: `bodycam Cheats runs external with cloud config sync, no files are written into the bodycam install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
+    q: "Is the loader injected into the PoE install?",
+    a: `PoE Cheats runs external with cloud config sync, no files are written into the PoE install directory. GGG enforcement risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
   },
   {
     id: "blog-vs-cheats",
     topic: "blog",
     icon: "faqBlogVsCheats",
-    q: "Are practice-mode commands the same as bodycam cheats?",
-    a: `No. Built-in practice/admin commands only work where you have host rights. Paid bodycam cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
+    q: "Are practice-mode commands the same as PoE cheats?",
+    a: `No. Built-in practice/admin commands only work where you have host rights. Paid PoE cheats are separate products for live maps and boss fights, see the ${proPage} and the ${guideAdmin}.`,
   },
   {
     id: "blog-setup",
@@ -288,7 +297,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqWhoLite",
     q: "Who should stay on Lite?",
-    a: `Players who only want ESP, map overlay, and stream-proof options without aim assist. Use ${litePage} and stay on ${lite}.`,
+    a: `Players who only want ESP, map overlay, and stream-proof options without mapping scripts. Use ${litePage} and stay on ${lite}.`,
     scopes: ["lite"],
   },
   {
@@ -300,20 +309,20 @@ export const siteFaqs: SiteFaqItem[] = [
     scopes: ["pro"],
   },
   {
-    id: "anti-cheat-update",
+    id: "GGG enforcement-update",
     topic: "safety",
     icon: "faqEacUpdate",
-    q: "What should I do after a anti-cheat or bodycam update?",
+    q: "What should I do after a GGG enforcement or PoE update?",
     a: a(
-      "Pause third-party software and ask support to confirm compatibility with the new Bodycam version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
+      "Pause third-party software and ask support to confirm compatibility with the new Path of Exile version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
     ),
   },
   {
-    id: "anti-cheat-init",
+    id: "GGG enforcement-init",
     topic: "setup",
     icon: "faqEacUpdate",
-    q: "anti-cheat says it failed to initialize, is that a ban?",
-    a: `Not necessarily. Verify Bodycam files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
+    q: "GGG enforcement says it failed to initialize, is that a ban?",
+    a: `Not necessarily. Verify Path of Exile files through Steam and follow official GGG client checks troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
   },
   {
     id: "discord-help",
@@ -321,15 +330,15 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "How do I get install help?",
     a: a(
-      "Open Discord after purchase with your order email, Windows version and bodycam client build. Staff walk through loader setup live.",
+      "Open Discord after purchase with your order email, Windows version and PoE client build. Staff walk through loader setup live.",
     ),
   },
   {
     id: "server-types",
     topic: "plans",
     icon: "faqServerModes",
-    q: "Do tiers work on matches, official servers and community servers?",
-    a: `Mode compatibility can change. Ask support which Bodycam modes and features are currently tested for ${lite} and ${pro} before buying.`,
+    q: "Do tiers work on maps, trade leagues and private leagues?",
+    a: `Mode compatibility can change. Ask support which Path of Exile modes and features are currently tested for ${lite} and ${pro} before buying.`,
   },
   {
     id: "zoom-hack",
@@ -351,17 +360,17 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "auto-farm",
     topic: "scripts",
     icon: "faqAutoFarm",
-    q: "Which tier includes objective helpers?",
-    a: `Objective helpers ship on ${pro}. ${lite} stays ESP-only without farm automation.`,
+    q: "Which tier includes league mechanic highlights?",
+    a: `league mechanic highlights ship on ${pro}. ${lite} stays ESP-only without farm automation.`,
     scopes: ["pro"],
   },
   {
     id: "private-cheats",
     topic: "safety",
     icon: "faqPrivateCheats",
-    q: "What are private bodycam cheats?",
+    q: "What are private PoE cheats?",
     a: a(
-      "Private means per-user keys and maintained builds, not public zip packs. bodycam Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
+      "Private means per-user keys and maintained builds, not public zip packs. PoE Cheats ships portal delivery for ESP, mapping scripts and map overlay tiers.",
     ),
   },
   {
@@ -389,10 +398,10 @@ export function getAllFaqs(): SiteFaqItem[] {
 }
 /** Shared FAQ block copy + filters (home, /faq/, products, blog). */ export const SITE_FAQ_SECTION_COPY =
   {
-    eyebrow: "bodycam topics",
-    title: "Browse bodycam cheat answers by category",
+    eyebrow: "PoE topics",
+    title: "Browse PoE cheat answers by category",
     subtitle:
-      "Filter bodycam plans, ESP, combat assist, products, setup and buy-guide answers.",
+      "Filter PoE plans, ESP, mapping scripts, products, setup and buy-guide answers.",
   } as const;
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
   "all",
@@ -430,7 +439,7 @@ export function getProductFaqs(
   );
   const scoped = siteFaqs.filter((f) => f.scopes?.includes(slug));
   const tierCompare = siteFaqs.filter((f) =>
-    ["rank-lite-vs-pro", "compare-plans", "undetected", "anti-cheat-update"].includes(
+    ["rank-lite-vs-pro", "compare-plans", "undetected", "GGG enforcement-update"].includes(
       f.id,
     ),
   );
@@ -451,16 +460,16 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-guide-start",
       topic: "blog",
       icon: "faqBlogGuideStart",
-      q: "Should I use practice-mode commands in live Community servers or Competitive?",
+      q: "Should I use practice-mode commands in live private leagues or Competitive?",
       a: a(
-        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate bodycam cheats from buybodycamcheats.net tiers, and carries ban risk.",
+        "No. private leagues-mode and offline trainer tools only work when you host private leagues offline. Live Competitive, maps and boss fights need separate PoE cheats from poecheats.net tiers, and carries ban risk.",
       ),
     },
     {
       id: "blog-guide-tier",
       topic: "blog",
       icon: "faqBlogGuideTier",
-      q: "Which tier matches this guide?",
+      q: "Which tier maps this guide?",
       a: `ESP and radar topics → ${lite}. Aim-control topics → ${pro}. Skin and other utilities have separate product details.`,
     },
     {
@@ -469,7 +478,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStatus",
       q: "Is this guide still valid after a patch?",
       a: a(
-        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each bodycam update or major patch.",
+        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each PoE update or major patch.",
       ),
     },
   ],
@@ -487,9 +496,9 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-setup-lobby",
       topic: "blog",
       icon: "faqBlogSetupLobby",
-      q: "Should I test in the community servers first?",
+      q: "Should I test in the private leagues first?",
       a: a(
-        "Yes. Load conservative presets in community servers or low-pop bot matches before busy matches, official servers and PvPs. Tune aim FOV, smoothing and ESP distance caps over several sessions.",
+        "Yes. Load conservative presets in private leagues or low-pop solo mapes before busy maps, trade leagues and PvPs. Tune aim FOV, smoothing and ESP distance caps over several sessions.",
       ),
     },
   ],
@@ -504,27 +513,27 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
   ],
   Updates: [
     {
-      id: "blog-updates-anti-cheat",
+      id: "blog-updates-GGG enforcement",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "How fast do builds update after a bodycam patch?",
+      q: "How fast do builds update after a PoE patch?",
       a: `Update timing varies. Ask support for the latest compatibility check before launching a third-party tool, and see ${guidePatch}.`,
     },
   ],
   Troubleshooting: [
     {
-      id: "blog-trouble-anti-cheat",
+      id: "blog-trouble-GGG enforcement",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "Is a anti-cheat error always a ban?",
+      q: "Is a GGG enforcement error always a ban?",
       a: a(
-        "No. Start with Windows PC file verification, a anti-cheat reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.",
+        "No. Start with Windows PC file verification, a GGG enforcement reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.",
       ),
     },
   ],
   Security: [
     {
-      id: "blog-sec-anti-cheat",
+      id: "blog-sec-GGG enforcement",
       topic: "blog",
       icon: "faqBlogSecVac",
       q: "Does this article guarantee availability status?",
@@ -557,7 +566,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     icon: "faqBlogDefault3",
     q: "Will settings in this article work next patch?",
     a: a(
-      "Check status after bodycam update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
+      "Check status after PoE update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
     ),
   },
 ];
@@ -575,7 +584,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       topic: "esp",
       icon: "faqBlogSlugEsp",
       q: "Which tier covers ESP and map overlay from this article?",
-      a: `${lite} includes Player ESP, Player and pack ESP, map overlay and FOV hack. ${pro} adds aim assist on the same overlay stack.`,
+      a: `${lite} includes monster ESP, Player and pack ESP, map overlay and FOV hack. ${pro} adds mapping scripts on the same overlay stack.`,
     });
   }
   if (
@@ -588,17 +597,17 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
       id: "blog-slug-scripts",
       topic: "scripts",
       icon: "faqBlogSlugScripts",
-      q: "Which tier includes the combat assist and shot timing modules in this article?",
-      a: `${pro} and ${pro} ship aim assist, target select and shot timing assist. ${lite} is ESP and map overlay only.`,
+      q: "Which tier includes the mapping scripts and shot timing modules in this article?",
+      a: `${pro} and ${pro} ship mapping scripts, target select and attack timing helper. ${lite} is ESP and map overlay only.`,
     });
   }
-  if (slug.includes("hwid") || slug.includes("ban") || slug.includes("anti-cheat")) {
+  if (slug.includes("hwid") || slug.includes("ban") || slug.includes("GGG enforcement")) {
     slugHints.push({
       id: "blog-slug-hwid",
       topic: "products",
       icon: "faqBlogSlugHwid",
       q: "Does this article replace HWID or UGC products?",
-      a: `Recovery and anti-cheat guides complement ${link("HWID recovery product details", productPath("hwid-spoofer"))} and ${link("UGC case-tracking page", productPath("ugc"))}, read product pages for workflow scope and realistic outcomes.`,
+      a: `Recovery and GGG enforcement guides complement ${link("HWID recovery product details", productPath("hwid-spoofer"))} and ${link("UGC case-tracking page", productPath("ugc"))}, read product pages for workflow scope and realistic outcomes.`,
     });
   }
   if (slug.includes("stream")) {
@@ -623,7 +632,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
 }
 export const compareRows = [
   {
-    feature: "Player ESP (boxes, names, stamina)",
+    feature: "monster ESP (boxes, names, energy shield)",
     icon: "comparePlayerEsp" as const,
     lite: true,
     pro: true,
@@ -665,13 +674,13 @@ export const compareRows = [
     pro: true,
   },
   {
-    feature: "Precision combat assist / aim assist",
+    feature: "Auto-loot & flask scripts",
     icon: "featureaimbot" as const,
     lite: false,
     pro: true,
   },
   {
-    feature: "Aim assist (smoothed)",
+    feature: "Loot pickup smoothing",
     icon: "softAim" as const,
     lite: false,
     pro: true,
@@ -695,7 +704,7 @@ export const compareRows = [
     pro: true,
   },
   {
-    feature: "Playstyle profiles (matches, official servers, community servers)",
+    feature: "Playstyle profiles (maps, trade leagues, private leagues)",
     icon: "stepCrosshair" as const,
     lite: false,
     pro: true,
@@ -707,7 +716,7 @@ export const compareRows = [
     pro: true,
   },
   {
-    feature: "objective helpers",
+    feature: "league mechanic highlights",
     icon: "compareAutoFarm" as const,
     lite: false,
     pro: false,

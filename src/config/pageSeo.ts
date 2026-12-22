@@ -10,101 +10,125 @@ export const META_DESC_MAX = 150;
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Bodycam Cheats | ESP, Aim Assist & Utilities',
+    title: 'Path of Exile Cheats | ESP & Map Reveal PC',
     description:
-      'Reissad added Easy Anti-Cheat in Bodycam v0.9 multiplayer. Compare ESP and aim tools, check loader status after patches, then buy Lite or Pro.',
-    h1: 'Bodycam Cheats',
-    h2: 'EAC multiplayer-aware modules',
+      'Undetected Path of Exile cheats for PC—ESP, map reveal, radar & auto-loot. Check loader status after GGG patches on poecheats.net.',
+    h1: 'Path of Exile Cheats',
+    h2: 'ESP, map hack, radar & auto-loot for mapping',
   },
-  '/products/bodycam-cheats/': {
-    title: 'Buy Bodycam Cheats | ESP, Aim & Utilities',
-    description: 'Compare Bodycam cheat tiers, ESP, aim features and utilities. Review current status and product details before choosing access for PC.',
-    h1: 'Buy Bodycam Cheats', h2: 'ESP, Aim Features & Utilities',
-  },
-  '/products/bodycam-cheats/lite/': {
-    title: 'Bodycam ESP Cheats for PC | Lite Features',
-    description: 'See what Bodycam Lite includes, from player ESP and map markers to display options. Check compatibility and status before checkout.',
-    h1: 'Bodycam ESP Cheats for PC',
-  },
-  '/products/bodycam-cheats/pro/': {
-    title: 'Bodycam Pro Cheats | Aim Assist & ESP',
-    description: 'Compare Bodycam Pro aim assistance, ESP and tuning options. Review setup details and current loader status before choosing a tier.',
-    h1: 'Bodycam Pro Cheats: Aim Assist & ESP',
-  },
-  '/products/bodycam-cheats/unlock-all/': {
-    title: 'Bodycam Skin Changer | Local Preview',
-    description: 'Learn how the Bodycam skin preview works, what appears only on your PC, and how it differs from permanent game inventory items.',
-    h1: 'Bodycam Skin Changer',
-  },
-  '/products/bodycam-cheats/hwid-spoofer/': {
-    title: 'Bodycam HWID Spoofer | Hardware Ban Help',
-    description: 'Understand Bodycam HWID restrictions, setup requirements and recovery options. Check whether your issue is device or account related.',
-    h1: 'Bodycam HWID Spoofer for Hardware Bans',
-  },
-  '/products/bodycam-cheats/ugc/': {
-    title: 'Bodycam Ban Appeal | UGC Recovery Tools',
-    description: 'Organize Bodycam appeal notes, evidence and timelines. See what UGC recovery tools can help with and what they cannot guarantee.',
-    h1: 'Bodycam Ban Appeal & Account Recovery',
-  },
-  '/products/bodycam-cheats/utilities/': {
-    title: 'Bodycam Utilities | 1PC Software vs Cloud DMA',
+  '/products/path-of-exile-cheats/': {
+    title: 'Buy Path of Exile Cheats | Lite & Pro',
     description:
-      'Compare Bodycam HWID spoofer, UGC appeals, and Cloud DMA. Decide 1PC vs second-PC setup, check EAC status, then checkout the utility you need.',
-    h1: 'Bodycam Cheat Utilities: Spoofer & Recovery',
+      'Buy Path of Exile cheats—map revealer, monster ESP, radar, auto-flask & currency loot tools. HWID spoofer add-ons. Status first on poecheats.net.',
+    h1: 'Buy Path of Exile Cheats',
+    h2: 'Map hack, ESP, radar loot & utilities',
   },
-  '/products/bodycam-cheats/details/': {
-    title: 'Bodycam Cheats Pricing | Tiers & Delivery',
-    description: 'Review Bodycam cheat tiers, delivery steps and checkout details. Compare Lite and Pro features and check current status before buying.',
-    h1: 'Bodycam Cheats Pricing & Checkout', h2: 'Modules included & secure delivery',
+  '/products/path-of-exile-cheats/lite/': {
+    title: 'Path of Exile Lite | ESP & Map Hack',
+    description:
+      'Lite Path of Exile cheats—monster ESP, map hack, map reveal & 2D radar. Zoom-friendly overlay. Verify undetected status before checkout.',
+    h1: 'Path of Exile Lite ESP & Map Hack',
+  },
+  '/products/path-of-exile-cheats/pro/': {
+    title: 'Path of Exile Pro | Auto-Loot & Scripts',
+    description:
+      'Pro Path of Exile cheats—auto-loot, auto-flask, currency filters & advanced ESP on Lite. Check GGG patch status before you map.',
+    h1: 'Path of Exile Pro Cheats',
+  },
+  '/products/path-of-exile-cheats/unlock-all/': {
+    title: 'Path of Exile Skin Preview Tool',
+    description:
+      'Local Path of Exile cosmetic preview on your PC—how it differs from real stash skins online and what streams still capture.',
+    h1: 'Path of Exile Skin Preview',
+  },
+  '/products/path-of-exile-cheats/hwid-spoofer/': {
+    title: 'Path of Exile HWID Spoofer | Ban Recovery',
+    description:
+      'Path of Exile HWID spoofer workflow—hardware flags, restore steps & when an account ban needs UGC instead of a spoofer.',
+    h1: 'Path of Exile HWID Spoofer',
+  },
+  '/products/path-of-exile-cheats/ugc/': {
+    title: 'Path of Exile Ban Appeal | UGC Tools',
+    description:
+      'Path of Exile ban appeal kit—timelines, evidence & UGC templates. Not a guaranteed unban; pairs with honest loader status checks.',
+    h1: 'Path of Exile Ban Appeal & UGC',
+  },
+  '/products/path-of-exile-cheats/utilities/': {
+    title: 'PoE Utilities | HWID Spoofer & DMA',
+    description:
+      'Path of Exile utilities—HWID spoofer, UGC appeals & Cloud DMA. Compare 1-PC vs second-PC setups; check status after GGG patches.',
+    h1: 'Path of Exile Cheat Utilities',
+  },
+  '/products/path-of-exile-cheats/details/': {
+    title: 'Path of Exile Cheats Pricing & Delivery',
+    description:
+      'Path of Exile cheat tiers, portal delivery & checkout steps. Lite map reveal vs Pro auto-loot—confirm loader online before paying.',
+    h1: 'Path of Exile Cheats Pricing',
+    h2: 'Tiers, delivery & supported modules',
   },
   '/blog/': {
-    title: 'Bodycam Cheats Guides | Setup & Updates',
-    description: 'Read Bodycam guides on ESP, setup, updates, settings and troubleshooting. Find practical answers before choosing a product or changing your setup.',
-    h1: 'Bodycam Cheats Guides', h2: 'Features, Setup & Updates',
+    title: 'Path of Exile Cheat Guides | ESP & Patches',
+    description:
+      'Guides for Path of Exile cheats—map hack setup, radar & loot ESP, auto-flask tips & GGG patch-day checks. Read before you buy.',
+    h1: 'Path of Exile Cheat Guides',
+    h2: 'ESP, map reveal & GGG patch help',
   },
   '/forum/': {
-    title: 'Bodycam Cheats Forum | Community Help',
-    description: 'Browse Bodycam discussions about setup, ESP, product tiers and updates, with links to detailed guides and support resources.',
-    h1: 'Bodycam Cheat Forum', h2: 'Community Discussions & Support',
+    title: 'Path of Exile Cheats Forum | Community',
+    description:
+      'Forum for Path of Exile cheats—ESP tuning, undetected status talk, auto-loot questions & post-GGG-patch habits on poecheats.net.',
+    h1: 'Path of Exile Cheats Forum',
+    h2: 'Radar, loot ESP & loader talk',
   },
   '/reviews/': {
-    title: 'Bodycam Cheats Reviews | Buyer Feedback',
-    description: 'Read buyer feedback about Bodycam product setup, features, updates and support. Browse reviews by product or star rating.',
-    h1: 'Bodycam Cheats Reviews', h2: 'Verified buyer ratings',
+    title: 'Path of Exile Cheats Reviews',
+    description:
+      'Buyer reviews for Path of Exile Lite & Pro—map reveal, radar, auto-loot setup and support after GGG updates. Filter by product.',
+    h1: 'Path of Exile Cheats Reviews',
+    h2: 'What mappers say after checkout',
   },
   '/faq/': {
-    title: 'Bodycam Cheats FAQ | Setup & Recovery',
-    description: 'Get answers about Bodycam product tiers, setup, loader status, account restrictions, recovery tools, checkout and delivery.',
-    h1: 'Bodycam Cheats FAQ', h2: 'Setup, loader & recovery',
+    title: 'Path of Exile Cheats FAQ',
+    description:
+      'FAQ—undetected loader status, map hack & ESP scope, auto-loot, currency filters, HWID spoofer needs & GGG patch pauses.',
+    h1: 'Path of Exile Cheats FAQ',
+    h2: 'Status, bans & feature basics',
   },
   '/terms/': {
-    title: 'Bodycam Cheats Terms of Sale',
-    description: 'Review the terms for Bodycam product licenses, digital delivery, refunds and acceptable use before placing an order.',
-    h1: 'Bodycam Cheats Terms of Sale',
+    title: 'Path of Exile Cheats Terms of Sale',
+    description:
+      'Terms for Path of Exile cheat licenses—digital delivery, refunds & acceptable use on poecheats.net before checkout.',
+    h1: 'Path of Exile Cheats Terms',
   },
   '/about/': {
-    title: 'About buybodycamcheats.net | Bodycam Cheats',
-    description: 'Learn about BuyBodycamCheats.org, our Bodycam product guides, status updates, support channels and editorial approach.',
-    h1: 'About Buy Bodycam Cheats',
+    title: 'About poecheats.net | Path of Exile Store',
+    description:
+      'About poecheats.net—we document Path of Exile ESP, map reveal & loader status after GGG patches—no fake undetected claims.',
+    h1: 'About Path of Exile Cheats',
   },
   '/status/': {
-    title: 'Bodycam Cheat Status | Loader Updates',
-    description: 'Check current Bodycam loader and product status before checkout or launch. See whether supported features are online, updating or offline.',
-    h1: 'Bodycam Cheats Loader Status',
+    title: 'Path of Exile Cheat Status | GGG Patches',
+    description:
+      'Loader status for Path of Exile cheats—online, rebuilding or paused after GGG patches & league updates. Check before every session.',
+    h1: 'Path of Exile Loader Status',
   },
   '/support/': {
-    title: 'Bodycam Cheat Support | Setup & Checkout',
-    description: 'Get help with Bodycam setup, loader access, checkout and troubleshooting. Find the right support route and details for your request.',
-    h1: 'Bodycam Cheats Support & Setup Help', h2: 'Loader & checkout help',
+    title: 'Path of Exile Cheats Support',
+    description:
+      'Support for Path of Exile cheats—install help, portal keys, billing & ban questions. Include order ID and last GGG patch date.',
+    h1: 'Path of Exile Cheats Support',
+    h2: 'Loader, checkout & recovery help',
   },
   '/privacy/': {
-    title: 'Privacy Policy | BuyBodycamCheats.org',
-    description: 'Read how BuyBodycamCheats.org handles site analytics, support requests and information related to checkout partners.',
+    title: 'Privacy Policy | poecheats.net',
+    description:
+      'Privacy on poecheats.net—analytics, support tickets & checkout partner data. We do not store game passwords on this site.',
     h1: 'Privacy Policy',
   },
   '/404/': {
-    title: 'Page Not Found | Bodycam Cheats',
-    description: 'This page could not be found. Visit Bodycam product details, setup guides, current status or support.',
+    title: 'Page Not Found | Path of Exile Cheats',
+    description:
+      'Page not found—browse Path of Exile products, map hack guides, loader status or support on poecheats.net.',
     h1: 'Page not found',
   },
 };

@@ -6,11 +6,11 @@ const distImages = path.resolve('dist/images');
 
 /** Brand/UI PNGs linked from HTML, manifest, or favicon.svg — never prune. */
 const KEEP_PNG = new Set([
-  'bodycam-akm-navbar.png',
-  'bodycam-logo-transparent.png',
-  'bodycam-mark-transparent.png',
-  'bodycam-logo.png',
-  'bodycam-round-logo.png',
+  'poe-akm-navbar.png',
+  'poe-logo-transparent.png',
+  'poe-mark-transparent.png',
+  'PoE-logo.png',
+  'PoE-round-logo.png',
   'feature-cards-front.png',
   'feature-cards-back.png',
 ]);

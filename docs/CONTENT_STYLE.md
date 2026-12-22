@@ -1,4 +1,4 @@
-# Content style (buybodycamcheats.net)
+# Content style (poecheats.net)
 
 Write like a knowledgeable player explaining the product, not like SEO filler.
 
@@ -8,16 +8,16 @@ Write like a knowledgeable player explaining the product, not like SEO filler.
 - No “In conclusion,” “Moreover,” or stacked em-dashes.
 - Do not repeat the slug keyword in every heading.
 
-## Game accuracy (Bodycam / PC)
+## Game accuracy (Path of Exile / PC)
 
 - Modes: Deathmatch, Team Deathmatch, Wingman, Zombies, Custom. Do not use other games’ mode names (no Red Dead, Isle, BF6).
-- Anti-cheat: **Easy Anti-Cheat (EAC)** on multiplayer since v0.9; do not claim “unbannable” or invent detection stats. Do not cite BattlEye for Bodycam.
+- Anti-cheat: **Easy Anti-Cheat (EAC)** on multiplayer since v0.9; do not claim “unbannable” or invent detection stats. Do not cite BattlEye for Path of Exile.
 - Weapons: rifles, SMGs, shotguns, pistols as in-game. Do not use survival-sim terms (herbs, carcass, grow %, operator dinosaurs).
 - Cheats here = ESP, soft aim, radar/map overlay, stream-proof overlay, loader/portal. Do not invent modules we do not ship.
 
 ## Product honesty
 
-- Match copy to tier lists on `/products/bodycam-cheats/` and to product screenshots.
+- Match copy to tier lists on `/products/path-of-exile-cheats/` and to product screenshots.
 - “Online” on the status banner means a maintained build for the current patch, not zero ban risk.
 - HWID spoofer and UGC are recovery utilities, not combat cheats.
 

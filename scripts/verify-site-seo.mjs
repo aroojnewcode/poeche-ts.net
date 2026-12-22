@@ -9,7 +9,7 @@ import { PATH_REDIRECTS } from '../src/config/path-redirects.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
-const ORIGIN = 'https://buybodycamcheats.net';
+const ORIGIN = 'https://poecheats.net';
 const failures = [];
 const passes = [];
 
@@ -94,14 +94,14 @@ for (const name of ['robots.txt', 'llms.txt', 'sitemap-index.xml']) {
 }
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
-if (!/Sitemap:\s*https:\/\/buybodycamcheats\.net\/sitemap-index\.xml/i.test(robots)) {
-  fail('robots.txt', 'Sitemap line wrong (expect https://buybodycamcheats.net/sitemap-index.xml)');
-} else ok('robots.txt Sitemap URL (buybodycamcheats.net)');
+if (!/Sitemap:\s*https:\/\/poecheats\.net\/sitemap-index\.xml/i.test(robots)) {
+  fail('robots.txt', 'Sitemap line wrong (expect https://poecheats.net/sitemap-index.xml)');
+} else ok('robots.txt Sitemap URL (poecheats.net)');
 
 const llms = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
-if (!/buybodycamcheats\.net/.test(llms) || /buybodycamcheats\.org/.test(llms)) {
-  fail('llms.txt', 'must use buybodycamcheats.net only (no buybodycamcheats.org)');
-} else if (/\/products\/bodycam-cheats\/elite\//.test(llms)) {
+if (!/poecheats\.net/.test(llms) || /poecheats\.org/.test(llms)) {
+  fail('llms.txt', 'must use poecheats.net only (no poecheats.org)');
+} else if (/\/products\/path-of-exile-cheats\/elite\//.test(llms)) {
   fail('llms.txt', 'dead elite product links');
 } else ok('llms.txt on-domain URLs');
 

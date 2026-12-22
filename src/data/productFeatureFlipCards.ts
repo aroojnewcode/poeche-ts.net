@@ -24,7 +24,7 @@ export const PRODUCT_FEATURE_FLIP_CARDS: ProductFeatureFlipCard[] = [
     viz: 'combat',
     bullets: [
       {
-        title: 'Soft aim pull',
+        title: 'Auto-loot scripts pull',
         desc: 'Natural, humanized pull toward valid targets.',
       },
       {
@@ -33,7 +33,7 @@ export const PRODUCT_FEATURE_FLIP_CARDS: ProductFeatureFlipCard[] = [
       },
       {
         title: 'Recoil control',
-        desc: 'Per-weapon sway helpers that stay subtle.',
+        desc: 'Per-camera zoom helpers that stay subtle.',
       },
     ],
   },

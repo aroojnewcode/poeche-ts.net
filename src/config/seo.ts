@@ -4,11 +4,11 @@ import { getPageSeoEntry } from './pageSeo';
 
 export const SITE_ORIGIN = `https://${t.site.domain}`;
 
-export const DEFAULT_OG_IMAGE = '/images/blog/bodycam-shot-1-og.webp';
+export const DEFAULT_OG_IMAGE = '/images/poe/poe-gameplay-1-og.webp';
 
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID as string | undefined;
 
-/** @example @buybodycamcheats */
+/** @example @poecheats */
 export const TWITTER_SITE = import.meta.env.PUBLIC_TWITTER_SITE as string | undefined;
 
 export const TWITTER_CREATOR = import.meta.env.PUBLIC_TWITTER_CREATOR as string | undefined;
@@ -67,7 +67,7 @@ export function pageTitle(keyword: string, brand = t.site.name): string {
 }
 
 /** Keep snippet descriptions readable and within Google's common 150-character target. */
-export function fitMetaDescription(input: string, max = 147): string {
+export function fitMetaDescription(input: string, max = 150): string {
   const text = cleanMetaText(input).replace(/\s+/g, ' ').trim();
   if (text.length <= max) return text;
   const shortened = text.slice(0, max - 1);
@@ -78,7 +78,7 @@ export function fitMetaDescription(input: string, max = 147): string {
 /** Normalize game-name casing and keep a branded title inside the 60-character target. */
 export function fitMetaTitle(input: string, brand = t.site.name): string {
   const normalized = cleanMetaText(input)
-    .replace(/\bbodycam\b/gi, 'Bodycam')
+    .replace(/\bbodycam\b/gi, 'Path of Exile')
     .replace(/\besp\b/gi, 'ESP')
     .replace(/\bhwid\b/gi, 'HWID')
     .replace(/\bobs\b/gi, 'OBS')

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.join(process.cwd(), 'dist');
-const origin = 'https://buybodycamcheats.net';
+const origin = 'https://poecheats.net';
 
 function walkHtml(dir, out = []) {
   for (const name of fs.readdirSync(dir, { withFileTypes: true })) {

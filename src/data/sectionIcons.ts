@@ -1,10 +1,10 @@
 import type { IconName } from '../components/icons/types';
 
 export const featureIcons: Record<string, IconName> = {
-  'Combat assist / Aim assist': 'featureaimbot',
-  'Player ESP': 'featureEsp',
-  'Vehicle & player ESP': 'featureMapOverlay',
-  'Aim Assist': 'stepCrosshair',
+  'Auto-loot / flask scripts': 'featureaimbot',
+  'monster ESP': 'featureEsp',
+  'Vehicle & monster ESP': 'featureMapOverlay',
+  'mapping scripts': 'stepCrosshair',
   'Utility Suite': 'featureUtilitySuite',
   'Auto Farm Helpers': 'compareAutoFarm',
   'Stream Proof': 'streamProof',
@@ -56,8 +56,8 @@ export const heroStatusPills: { icon: IconName; label: string }[] = [
   { icon: 'mapOverlayOnline', label: 'Map Overlay Online' },
   { icon: 'seasonBuild', label: 'Season Build' },
   { icon: 'undetected', label: 'Online' },
-  { icon: 'softAim', label: 'Aim assist Ready' },
-  { icon: 'noRecoil', label: 'Aim Assist' },
+  { icon: 'softAim', label: 'mapping scripts Ready' },
+  { icon: 'noRecoil', label: 'mapping scripts' },
   { icon: 'streamProof', label: 'Stream Proof' },
   { icon: 'lootEsp', label: 'Loot ESP' },
   { icon: 'skeletonEsp', label: 'Player Outlines' },

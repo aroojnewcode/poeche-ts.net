@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root = process.cwd();
 const widths = [320, 400, 512, 640, 960];
-const dirs = ['public/images/blog'];
+const dirs = ['public/images/blog', 'public/images/poe'];
 
 const WIDTH_SUFFIX = /-(320|400|512|640|960|og)\.webp$/i;
 
